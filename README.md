@@ -37,7 +37,7 @@ To find out which key was pressed, you need to know which low tone and which hig
 - Matplotlib
 - sounddevice (imported for optional audio playback)
 ```bash
-pip install numpy scipy matplotlib sounddevice
+pip install -r requirements.txt
 ```
  
 ## Usage
